@@ -1,0 +1,131 @@
+{
+  "built_at": "2026-12-12T05:07:42+00:00",
+  "bundle_id": "2026-12-12_6c6336ba",
+  "chunking": {
+    "boilerplate_removed": true,
+    "header_fields": [
+      "title",
+      "agency",
+      "location",
+      "grade"
+    ],
+    "max_words": 180,
+    "sections": [
+      "summary",
+      "duties",
+      "qualifications"
+    ],
+    "strategy": "per_section"
+  },
+  "counts": {
+    "chunks": 2135,
+    "postings": 372
+  },
+  "embedding": {
+    "dim": 384,
+    "doc_prefix": "",
+    "dtype": "int8",
+    "max_tokens": 512,
+    "model": "Xenova/bge-small-en-v1.5",
+    "normalized": true,
+    "onnx_file": "onnx/model.onnx",
+    "pooling": "cls",
+    "quantization": "per_row_symmetric",
+    "query_prefix": "Represent this sentence for searching relevant passages: ",
+    "runtime": "onnx"
+  },
+  "files": {
+    "BUNDLE.md": {
+      "bytes": 16791,
+      "sha256": "9adc2bdf88117edb109262d64be228cf8441ba104f07b4dc3a50a5ebef5c8d54"
+    },
+    "CONTRACT.md": {
+      "bytes": 3926,
+      "sha256": "c26fa37c652ba3500fb419d154ce75d0f44804bd2021f52eef9b96f705d34973"
+    },
+    "chunks.jsonl": {
+      "bytes": 2502160,
+      "sha256": "6aba92073769b847157b6780ae56cae76606d2563b219868b5a516a8b49cff6e"
+    },
+    "conformance.json": {
+      "bytes": 1347,
+      "sha256": "c78340a2a38e6265d4b967bf31cca12a01ae74b08dc32f264629be167477ff83"
+    },
+    "facets.json": {
+      "bytes": 10631,
+      "sha256": "b71bf4f8c432fc1e21c9410a9ffcec5b0389c70d8eb8522eb110774d04f5bab1"
+    },
+    "index.jsonl": {
+      "bytes": 215109,
+      "sha256": "bbae1da45c707c968ce35acd9bbc1f613eda48029e77168370186eb902a60199"
+    },
+    "posting_scales.f32.bin": {
+      "bytes": 1488,
+      "sha256": "9b445d51b8120ef36c551de03f7630bbb90fa05226441633aeb6b77f68e65fd1"
+    },
+    "posting_vectors.int8.bin": {
+      "bytes": 142848,
+      "sha256": "a78e9a77f61ebf27e6407493a176e13e5355e59b62488aed9b0f9bce6cf94457"
+    },
+    "postings.jsonl": {
+      "bytes": 3430088,
+      "sha256": "e2de614444490ff448a75c1ac60a4005f5f62d88c19be08eb66326ccbed9a7d9"
+    },
+    "quality.json": {
+      "bytes": 813,
+      "sha256": "2f2f084cb84adec4b7c9b83b5ec0780226ff06c7ae9ef773a2c7ceb6da1c9704"
+    },
+    "scales.f32.bin": {
+      "bytes": 8540,
+      "sha256": "f1befa0deb671b5311ace349c041034bacdef342764326c92ea7c3015e8f6c55"
+    },
+    "schema/chunks.schema.json": {
+      "bytes": 759,
+      "sha256": "d3c5a25fed29d0ec495a9f8609b159f9da6c846b092f8c033b3b0cf97ce2cfd8"
+    },
+    "schema/index.schema.json": {
+      "bytes": 2645,
+      "sha256": "eedd1af9286385895590e8568799eeb16e8d381c1e15028075766b7fe3819eb2"
+    },
+    "schema/manifest.schema.json": {
+      "bytes": 2691,
+      "sha256": "8a687b6b81dfddfbd95fd2197a4b1f197b4fdd9df8f25808c04df8a06afa6d65"
+    },
+    "schema/postings.schema.json": {
+      "bytes": 5895,
+      "sha256": "bada6e3007890900fc1b4532658ea595e04d66f7db59da1bc54c69036807496f"
+    },
+    "vectors.int8.bin": {
+      "bytes": 819840,
+      "sha256": "42fcbfde4c082da31c4013de76c5098318e74a4e51c1d32e8d21ad77bc73fdc2"
+    }
+  },
+  "lexical": {
+    "bm25": {
+      "b": 0.75,
+      "k1": 1.2
+    },
+    "tokenizer": "v1"
+  },
+  "posting_embedding": {
+    "dtype": "int8",
+    "fallback": "all_chunks",
+    "method": "mean",
+    "normalized": true,
+    "quantization": "per_row_symmetric",
+    "sections": [
+      "duties",
+      "qualifications"
+    ]
+  },
+  "schema_version": "1.3.0",
+  "source": {
+    "api": "usajobs",
+    "as_of": "2026-12-12",
+    "series": [
+      "2210"
+    ],
+    "snapshot": "2026-12-12",
+    "status": "open"
+  }
+}
